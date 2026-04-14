@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.pypirc
+
+# Virtual environments
+venv/
+.env
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Testing
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.pytest_cache/
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs and Outputs
+*.log
+logs/
+*.log.*
+outputs/
+shap*.html
+lime*.html
+attention*.html
+attention*.json
+cme*.html
+cme*.json
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Miscellaneous
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# outputs & artifacts
+output/
+output_*/
+*.zip
+*.html
+*.json
+*.png
+*.pdf
+*.svg
+*.csv
+*.tex
